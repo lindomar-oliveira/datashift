@@ -1,0 +1,52 @@
+{
+  "name": "datashift",
+  "version": "0.1.0-beta.1",
+  "description": "A simple, powerful library for mapping and transforming objects with declarative schemas",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "./dist"
+  ],
+  "keywords": [
+    "dto",
+    "object-mapping",
+    "object-transformation",
+    "serialization",
+    "transform",
+    "typescript"
+  ],
+  "author": "Lindomar Oliveira <lindomar.souza1999@gmail.com> (https://github.com/lindomar-oliveira)",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+    "lint": "eslint src --ext .ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "prebuild": "npm run lint",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@tsconfig/node20": "^20.1.8",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.0.9",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "jest": "^30.2.0",
+    "prettier": "3.8.0",
+    "ts-jest": "^29.4.6",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.53.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lindomar-oliveira/datashift.git"
+  },
+  "homepage": "https://github.com/lindomar-oliveira/datashift#readme",
+  "bugs": {
+    "url": "https://github.com/lindomar-oliveira/datashift/issues"
+  }
+}
